@@ -1,11 +1,12 @@
 # Table of Contents
 1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](#my-topic-subtitle)
+2. [My topic subtitle](#long-title-for-a-place-to-link)
+3. [my 3rd heading](#Heading-2)
 
-Here is my text.
 # Heading 1
 ## Heading 2
-### Heading 3
+### long title for a place to link
+
 
 Welcome to the TrainingTC wiki!
 | col1 | col2| col3 | col4|
@@ -25,3 +26,9 @@ Welcome to the TrainingTC wiki!
 
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=-HE1fDlWBp0">
+         <img src="https://img.youtube.com/vi/Z-HE1fDlWBp0/0.jpg" style="width:100%;">
+      </a>
+</div>
