@@ -28,7 +28,7 @@ Welcome to the TrainingTC wiki!
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=-HE1fDlWBp0">
+      <a href="https://www.youtube.com/watch?v=rae3AC4kWjU">
          <img src="https://img.youtube.com/vi/Z-HE1fDlWBp0/0.jpg" style="width:100%;">
       </a>
 </div>
